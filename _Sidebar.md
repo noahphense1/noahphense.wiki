@@ -1,1 +1,1 @@
-_Sidebar
+Hip-hop/Rap Artist from Hawthorne, California.
